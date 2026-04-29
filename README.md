@@ -6,7 +6,7 @@ A clean and modern clone of the **Upwork** website built with pure **HTML** and 
 
 ## 🔗 Live Demo
 
-👉 *(Add your Netlify or live link here)*
+👉 https://upwork-landing-page.netlify.app/
 
 ---
 
